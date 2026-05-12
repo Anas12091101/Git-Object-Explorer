@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitx"
+version = "0.1.0"
+description = "A CLI tool to explore Git objects directly from .git/objects"
+requires-python = ">=3.9"
+
+[project.scripts]
+gitx = "gitx.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: gitx
+Version: 0.1.0
+Summary: A CLI tool to explore Git objects directly from .git/objects
+Requires-Python: >=3.9

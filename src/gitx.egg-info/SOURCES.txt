@@ -1,0 +1,9 @@
+pyproject.toml
+src/gitx/__init__.py
+src/gitx/cli.py
+src/gitx/objects.py
+src/gitx.egg-info/PKG-INFO
+src/gitx.egg-info/SOURCES.txt
+src/gitx.egg-info/dependency_links.txt
+src/gitx.egg-info/entry_points.txt
+src/gitx.egg-info/top_level.txt
